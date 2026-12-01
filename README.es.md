@@ -8,7 +8,7 @@
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-slopmonster/guia/es/**
 
 El texto de IA tiene un olor. `delve`, `seamless`, `unlock`, `it's not just a tool, it's a
 journey`. El lector ya lo nota, y una página con ese olor es una página en la que deja
@@ -90,7 +90,7 @@ copiarlo en tu propio repositorio.
 
 ### Instalar como skill de agente
 
-**Claude Code:** copia esta carpeta a `~/.claude/skills/slopmonster/` y escribe `/slopmonster`,
+**Claude Code:** copia esta carpeta a `~/.claude/skills/arckhe-slopmonster/` y escribe `/slopmonster`,
 «quita el slop de esto» o «de-slop this». **Codex y otros agentes:** indica al agente que use el
 `SKILL.md`. Son instrucciones en markdown puro, nada específico de Claude.
 

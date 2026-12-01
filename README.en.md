@@ -8,7 +8,7 @@
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-slopmonster/guia/en/**
 
 AI text has a smell. `delve`, `seamless`, `unlock`, `it's not just a tool, it's a
 journey`. Readers already notice, and a page with that smell is a page they stop
@@ -90,7 +90,7 @@ copy into your own repository.
 
 ### Install as an agent skill
 
-**Claude Code:** copy this folder to `~/.claude/skills/slopmonster/` and say `/slopmonster`,
+**Claude Code:** copy this folder to `~/.claude/skills/arckhe-slopmonster/` and say `/slopmonster`,
 "clean the slop out of this" or "de-slop this." **Codex and other agents:** point the agent to
 `SKILL.md`. They're plain Markdown instructions, nothing specific to Claude.
 

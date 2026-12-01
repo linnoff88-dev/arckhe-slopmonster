@@ -18,7 +18,7 @@
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-slopmonster/guia/**
 
 Texto de IA tem cheiro. `delve`, `seamless`, `unlock`, `it's not just a tool, it's a journey`. O leitor jêÂ¡ percebe, e uma pêÂ¡gina com esse cheiro êÂ© uma pêÂ¡gina em que ele para de confiar.
 
@@ -84,7 +84,7 @@ Sem dependêÂªncias. O pontuador êÂ© Python puro, biblioteca padrêÂ
 
 ### Instalar como skill de agente
 
-**Claude Code:** copie esta pasta para `~/.claude/skills/slopmonster/` e diga `/slopmonster`, "tira o slop disso" ou "de-slop this". **Codex e outros agentes:** aponte o agente para o
+**Claude Code:** copie esta pasta para `~/.claude/skills/arckhe-slopmonster/` e diga `/slopmonster`, "tira o slop disso" ou "de-slop this". **Codex e outros agentes:** aponte o agente para o
 `SKILL.md`. SêÂ£o instruêÂ§êÂµes em markdown puro, nada especêÂ­fico do Claude.
 
 ## A limpeza sabe qual modelo escreveu
