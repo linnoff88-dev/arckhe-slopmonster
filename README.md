@@ -1,4 +1,4 @@
-[![arckhe-slopmonster — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-slopmonster/)
+[![arckhe-slopmonster — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-slopmonster/guia/)
 
 # SlopMonster
 
