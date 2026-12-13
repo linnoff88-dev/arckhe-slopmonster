@@ -6,7 +6,7 @@
 
 <div align="center">
   <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>Arckhé</strong></p>
+  <p><strong>ARCKHÉ</strong></p>
 </div>
 
 
@@ -264,5 +264,5 @@ MIT. A mesma dos humanizadores em que se apoia.
 
 <div align="center">
   <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>Arckhé</strong></p>
+  <p><strong>ARCKHÉ</strong></p>
 </div>
